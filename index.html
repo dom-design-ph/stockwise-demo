@@ -8,11 +8,13 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="app">
+  <div id="login" class="login" hidden></div>
+
+  <div class="app" id="app" hidden>
     <aside class="sidebar">
       <div class="brand">
-        <span class="logo">SW</span>
-        <div><strong>StockWise</strong><small id="biz-name"></small></div>
+        <span id="brand-logo"></span>
+        <div><strong id="biz-name"></strong><small>StockWise</small></div>
       </div>
       <nav id="nav" aria-label="Main"></nav>
       <p class="demo-note">Demo version · your changes are saved only in this browser</p>
@@ -24,21 +26,25 @@
           <h1 id="page-title"></h1>
           <span class="type-pill" id="type-pill"></span>
         </div>
-        <label class="switcher">
-          <span>Demo business</span>
-          <select id="type-switch" aria-label="Choose demo business type"></select>
-        </label>
+        <div class="top-right">
+          <label class="switcher">
+            <span>Demo business</span>
+            <select id="type-switch" aria-label="Choose demo business type"></select>
+          </label>
+          <div class="userchip" id="userchip"></div>
+        </div>
       </header>
       <section id="view"></section>
     </main>
   </div>
 
-  <nav class="bottom-nav" id="bottom-nav" aria-label="Main (mobile)"></nav>
+  <nav class="bottom-nav" id="bottom-nav" aria-label="Main (mobile)" hidden></nav>
 
   <dialog id="modal"><form id="modal-form" novalidate></form></dialog>
   <div id="toast" role="status" aria-live="polite"></div>
 
   <script src="data.js"></script>
+  <script src="xlsx.js"></script>
   <script src="app.js"></script>
 </body>
 </html>
