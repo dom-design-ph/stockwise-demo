@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>StockWise · Inventory demo</title>
+  <meta name="description" content="Demo inventory system for cafés, restaurants, hotels, supermarkets and warehouses.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <span class="logo">SW</span>
+        <div><strong>StockWise</strong><small id="biz-name"></small></div>
+      </div>
+      <nav id="nav" aria-label="Main"></nav>
+      <p class="demo-note">Demo version · your changes are saved only in this browser</p>
+    </aside>
+
+    <main>
+      <header class="topbar">
+        <div class="titles">
+          <h1 id="page-title"></h1>
+          <span class="type-pill" id="type-pill"></span>
+        </div>
+        <label class="switcher">
+          <span>Demo business</span>
+          <select id="type-switch" aria-label="Choose demo business type"></select>
+        </label>
+      </header>
+      <section id="view"></section>
+    </main>
+  </div>
+
+  <nav class="bottom-nav" id="bottom-nav" aria-label="Main (mobile)"></nav>
+
+  <dialog id="modal"><form id="modal-form" novalidate></form></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
